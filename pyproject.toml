@@ -29,7 +29,7 @@ dependencies = [
     "zstd-asgi (>=1.0,<2.0)",
     "colorspacious (>=1.1.2,<2.0.0)",
     "astropy-healpix (>=2.0.1,<3.0.0)",
-    "plotly (>=7.1.0,<7.2.0)",
+    "plotly (>=7.3.0,<7.4.0)",
     "pyarrow (>=25.0.1,<26)",
     "hishel (>=1.1.9,<2.0.0)",
     "httpx (>=0.28.1,<1)",
@@ -48,13 +48,13 @@ pyiceberg = ["pyiceberg (>=0.12.0,<0.13.0)"]
 [dependency-groups]
 dev = [
     "pytest (>=9.0.2,<10.0.0)",
-    "mypy (>=2.4,<2.5)",
+    "mypy (>=2.5,<2.6)",
     "scipy-stubs (>=1.17.0.2,<2.0.0.0)",
     "pyarrow-stubs (>=20.0.0.20251215,<21.0.0.0)",
     "testcontainers (>=4.14.1,<5.0.0)",
     "pytest-asyncio (>=1.3.0,<2.0.0)",
     "pytest-mock (>=3.15.1,<4.0.0)",
-    "redis (>=8.1.0,<8.2.0)",
+    "redis (>=8.2.1,<8.3.0)",
 ]
 
 [tool.poetry]
