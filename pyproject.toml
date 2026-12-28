@@ -74,12 +74,17 @@ build-backend = "poetry.core.masonry.api"
 [tool.pytest.ini_options]
 minversion = "6.0"
 addopts = "--showlocals -r a -v --integration"
+asyncio_default_fixture_loop_scope = "function"
 filterwarnings = [
     "error",
     "default::pytest.PytestUnraisableExceptionWarning",
     "ignore:datetime\\.datetime\\.utcnow\\(\\) is deprecated:DeprecationWarning:botocore",
     "ignore:The @wait_container_is_ready decorator is deprecated:DeprecationWarning:testcontainers",
     "ignore::async_lru.AlruCacheLoopResetWarning",
+    # colorspacious 1.1.2 (PyPI, 2018, unmaintained -- see njsmith/colorspacious#32)
+    # has a literal '\D' in a docstring meant for Sphinx :math: markup, which
+    # trips SyntaxWarning: invalid escape sequence at compile/import time.
+    "ignore:invalid escape sequence:SyntaxWarning",
 ]
 
 [tool.mypy]
